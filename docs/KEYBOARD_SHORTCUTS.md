@@ -17,6 +17,8 @@
 | `R` / `.` | Bật/tắt chế độ Dấu lặng (`R`) · Chấm dôi trường độ (`.`) |
 | `T` / `S` | Nối ngân sang nốt kế (`Tie`) · Vẽ dấu luyến (`Slur`) |
 | `Space` | Phát / Tạm dừng tổng phổ hoặc Thác nốt |
+| `Ctrl + Shift + M` | Nhập tệp Standard MIDI chuyển thẳng sang Tổng phổ 5 dòng (`MIDI → Sheet`) |
+| `Ctrl + Alt + M` | Xuất Tổng phổ 5 dòng hiện tại ra tệp Standard MIDI (`Sheet → MIDI`) |
 | `Shift + R` | Thu MIDI thời gian thực từ đàn ngoài hoặc bàn phím |
 | `F8` | Giữ bàn đạp ngân vang (`Sustain Pedal CC64`) |
 | `F6` / `F7` | Lật trang tổng phổ (tương thích bàn đạp Bluetooth HID) |

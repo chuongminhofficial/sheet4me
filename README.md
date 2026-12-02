@@ -5,8 +5,8 @@
 <h1 align="center">Sheet4Me Studio Pro 2.0</h1>
 
 <p align="center">
-  <strong>Phần Mềm Tách Nhạc 4-Stem Đa Luồng · Khắc Tổng Phổ 5 Dòng Kéo Thả Trực Quan &amp; Chuyển Đổi Hai Chiều Music ↔ Sheet</strong><br>
-  <em>Chuẩn Pro-Studio Matte Charcoal Workstation · Windows 10 / 11 (x64) · Bản cài đặt &amp; Portable đã ký số SHA-256</em>
+  <strong>Phần Mềm Tách Nhạc 4-Stem Đa Luồng · Khắc Tổng Phổ 5 Dòng Kéo Thả Trực Quan · Chuyển Đổi Hai Chiều MIDI ↔ Sheet &amp; Music ↔ Sheet</strong><br>
+  <em>Chuẩn Pro-Studio Matte Charcoal Workstation · 20 Nhạc Cụ Vật Lý &amp; Formant · Windows 10 / 11 (x64) Ký Số SHA-256</em>
 </p>
 
 <p align="center">
@@ -32,18 +32,19 @@
 - **Kéo dời Hợp âm & Sắc thái trên bản nhạc:** Nắm trực tiếp ký hiệu hợp âm (`Cmaj7`, `G7`) hoặc sắc thái (`mf`, `f`) để chuyển hoặc sao chép (`Alt + Kéo`) sang ô nhịp khác.
 - **Thả tệp trực tiếp vào bàn giấy:** Kéo tệp `.wav`, `.mp3`, `.flac`, `.ogg` từ Windows Explorer thả vào trang nhạc để tự động tách 4-Stem & dựng khuông 5 dòng, hoặc thả `.mid`, `.musicxml`, `.s4m` để mở ngay tổng phổ.
 
-### 2. Chuyển Đổi Hai Chiều `Music ↔ Sheet` Linh Hoạt (Miễn Phí Local / BYOK & Cloud Theo Lượt)
+### 2. Chuyển Đổi Hai Chiều `MIDI ↔ Sheet` & `Music ↔ Sheet` Toàn Diện
+- **`MIDI → Sheet` & `Sheet → MIDI` (Miễn phí 0 ₫ · Tức thì Offline):** Nút truy cập một chạm ngay trên thanh công cụ chính (`Ctrl+Shift+M` / `Ctrl+Alt+M`), trên `Thác nốt` và trong `Band & DAW`. Hỗ trợ đọc/xuất nhị phân Standard MIDI Format 0 & Format 1 (`.mid` / `.midi`), tự động tách kênh đa bè, nhận diện 128 nhạc cụ General MIDI (`Program Change`), bàn đạp ngân `CC64`, trải khung lặp `|: :| & Volta`, và chia khuông đôi Đại dương cầm (`Sol + Fa` tại `C4`).
 - **AI Local Eco (`< 45 MB RAM` — Miễn phí 0 ₫):** Dành cho laptop văn phòng và máy cấu hình thấp, chạy ngoại tuyến 100% không giới hạn lượt.
 - **AI Local Studio (`44.1 kHz` — Miễn phí 0 ₫):** Phân tách 4 kênh độc lập (*Vocal, Piano, Bass, Trống*) bằng STFT/ISTFT đa nhân, nhận diện cao độ YIN và tổng hợp ngược kèm buồng vang *Schroeder Hall Reverb* chuẩn `-14 LUFS`.
 - **Tự Gọi API Ngoài (`BYOK` — Miễn phí 0 ₫):** Tự nhập khóa cá nhân (Google Gemini, OpenAI Audio, Klangio hoặc Custom REST Endpoint) lưu mã hóa `ChaCha20-Poly1305` ngay trên máy cá nhân, gọi thẳng không qua trung gian và không tính phí.
 - **Cloud AI Máy Chủ (Tính phí theo lượt):** Dành cho người dùng không muốn tự cấu hình khóa API — chỉ tính phí theo từng lượt chuyển đổi thực tế hoặc trừ vào gói lượt đã đăng ký.
 
-![Chuyển đổi hai chiều Sheet ↔ Music & Chế độ BYOK Miễn phí](assets/screenshots/bidirectional-converter.png)
+![Chuyển đổi hai chiều MIDI ↔ Sheet, Music ↔ Sheet & Chế độ BYOK Miễn phí](assets/screenshots/bidirectional-converter.png)
 
-### 3. Biểu Diễn Đại Dương Cầm, Thác Nốt & Phần Cứng Sân Khấu
-- **Âm học Đại dương cầm thời gian thực:** 3 đặc tính âm sắc (`Concert C7`, `Royal 3D`, `Dạ âm Felt`) với 5 thanh fader vật lý (*Độ cứng búa nỉ, Cộng hưởng dây, Âm nhả phím, Độ mở nắp đàn, Âm hình Stereo*) và bộ 3 Pedal (`Sustain CC64`, `Sostenuto CC66`, `Una Corda CC67`, `Biểu cảm CC11`).
-- **Chế độ `Thác nốt` (Falling-Note Waterfall Piano Roll):** Hiển thị dòng nốt rơi khớp chính xác từng phím trắng/đen trên bàn phím Piano 88 phím bên dưới.
-- **Kết nối Phần cứng & Xuất bản Đa chuẩn:** Hỗ trợ USB MIDI In/Out, Bluetooth BLE-MIDI, VST3 Host, bàn đạp lật trang Bluetooth (`F6`/`F7`/`PageDown`), máy lên dây Chromatic Tuner `440 Hz`, kiểm lỗi nhạc lý tự động (`Ctrl+Shift+V`), Vòng tròn Bậc 5 (`Ctrl+Shift+K`) và xuất bản **Master WAV, Standard MIDI, MusicXML 4.0, PDF**.
+### 3. Hệ 20 Nhạc Cụ Mô Phỏng Vật Lý/Formant & Thác Nốt Căn Chuẩn Từng Phím
+- **20 Nhạc cụ Phòng thu Chân thực:** Mô phỏng âm học riêng biệt cho từng nhạc cụ trên cả WebAudio thời gian thực và kết xuất WAV 44.1 kHz: *Đại dương cầm Concert C7, Electric Piano Rhodes FM, Harpsichord, Đại phong cầm Pipe Organ, Celesta/Music Box, Guitar Acoustic Nylon, Violin Stradivari, Dàn dây Giao hưởng, Violoncello, Sáo Concert Flute (kèm hơi thổi chiff), Clarinet Gỗ, Alto Saxophone, Trumpet, French Horn, Giọng hát Vocal & Hợp xướng Choir Formant ("Aah"), Guitar Bass Điện, Contrabass, Analog Synth Lead* và *Bộ Trống Phòng Thu (Kick, Snare, Hi-Hat, Cymbal, Tom)*.
+- **Chế độ `Thác nốt` (`Falling-Note MIDI Waterfall`):** Mở rộng toàn màn hình, tự động đo tọa độ thực của 88 phím Piano bên dưới để căn thẳng tuyệt đối (`0px` sai lệch), in trực tiếp tên nốt (`C4 · D4` hoặc `Đô · Rê · Mi`) bên trong từng thanh rơi, phân màu rõ Tay Phải / Tay Trái / Giai Điệu, đồng bộ chính xác khung lặp `|: :|` và hỗ trợ kéo/lăn chuột tua phách trực tiếp.
+- **Kết nối Phần cứng & Xuất bản Đa chuẩn:** Hỗ trợ USB MIDI In/Out, Bluetooth BLE-MIDI, VST3 Host, bàn đạp 3 Pedal (`CC64/CC66/CC67`) & lật trang Bluetooth (`F6`/`F7`/`PageDown`), máy lên dây Chromatic Tuner `440 Hz`, kiểm lỗi nhạc lý (`Ctrl+Shift+V`), Vòng tròn Bậc 5 (`Ctrl+Shift+K`) và xuất bản **Master WAV, Standard MIDI, MusicXML 4.0, PDF**.
 - **Kho 6 Tác Phẩm Không Bản Quyền (`Public Domain CC0`):** Tích hợp sẵn 6 bản phối cổ điển & dân ca cho phép biểu diễn và sử dụng thương mại hợp pháp.
 
 ![Chế độ Thác nốt biểu diễn đồng bộ bàn phím 88 phím](assets/screenshots/waterfall-piano.png)
