@@ -32,12 +32,16 @@
 - **Kéo dời Hợp âm & Sắc thái trên bản nhạc:** Nắm trực tiếp ký hiệu hợp âm (`Cmaj7`, `G7`) hoặc sắc thái (`mf`, `f`) để chuyển hoặc sao chép (`Alt + Kéo`) sang ô nhịp khác.
 - **Thả tệp trực tiếp vào bàn giấy:** Kéo tệp `.wav`, `.mp3`, `.flac`, `.ogg` từ Windows Explorer thả vào trang nhạc để tự động tách 4-Stem & dựng khuông 5 dòng, hoặc thả `.mid`, `.musicxml`, `.s4m` để mở ngay tổng phổ.
 
-### 2. Chuyển Đổi Hai Chiều `MIDI ↔ Sheet` & `Music ↔ Sheet` Toàn Diện
-- **`MIDI → Sheet` & `Sheet → MIDI` (Miễn phí 0 ₫ · Tức thì Offline):** Nút truy cập một chạm ngay trên thanh công cụ chính (`Ctrl+Shift+M` / `Ctrl+Alt+M`), trên `Thác nốt` và trong `Band & DAW`. Hỗ trợ đọc/xuất nhị phân Standard MIDI Format 0 & Format 1 (`.mid` / `.midi`), tự động tách kênh đa bè, nhận diện 128 nhạc cụ General MIDI (`Program Change`), bàn đạp ngân `CC64`, trải khung lặp `|: :| & Volta`, và chia khuông đôi Đại dương cầm (`Sol + Fa` tại `C4`).
+### 2. Chuyển Đổi Hai Chiều `MIDI ↔ Sheet` (2 Lựa Chọn Rõ Ràng) & `Music ↔ Sheet` Toàn Diện
+- **`MIDI → Sheet` & `Sheet → MIDI` với 2 Chế Độ Xử Lý Tùy Chọn (`Ctrl+Shift+M` / `Ctrl+Alt+M`):**
+  1. **Lựa chọn 1 — Cloud Xử Lý (`cloud_server`):** Xử lý trên máy chủ Cloud AI của Sheet4Me để tự động lượng tử hóa nhịp, suy luận ký hiệu hợp âm cho từng ô nhịp (`MIDI → Sheet`) và diễn cảm hóa vận tốc phách mạnh/nhẹ (`Sheet → MIDI`), trừ 1 lượt Cloud theo gói đang kích hoạt.
+  2. **Lựa chọn 2 — Tự Dùng API Tương Thích Hoặc Bên Thứ 3 (`compatible_third_party` · Miễn phí 0 ₫):** Sử dụng ngay bộ chuyển đổi chuẩn mở bên thứ 3 (*BasicPitch / Standard MIDI Format 0 & 1* — không cần API Key) hoặc tự gắn API tương thích *OpenAI / OpenRouter / Groq / Ollama / Google Gemini / Klangio* mã hóa `ChaCha20-Poly1305` cục bộ trên máy, hoàn toàn miễn phí `0 ₫` và không trừ lượt máy chủ.
+- **Bộ Phát Tổng Phổ Thời Gian Thực Không Trễ & Chống Rè (`Lookahead Audio Scheduler < 20ms`):** Lập lịch âm thanh theo cửa sổ trượt `25ms` kết hợp bảng sóng hài băng thông giới hạn (`PeriodicWave`), mạng phản xạ buồng vang Stereo Hall siêu nhẹ và bộ nén/giới hạn mềm `2x Oversampled Soft-Clipper` giúp bấm **Play** phát ngay lập tức, mượt mà và trong trẻo kể cả trên tổng phổ dày nhiều bè hợp âm.
 - **AI Local Eco (`< 45 MB RAM` — Miễn phí 0 ₫):** Dành cho laptop văn phòng và máy cấu hình thấp, chạy ngoại tuyến 100% không giới hạn lượt.
 - **AI Local Studio (`44.1 kHz` — Miễn phí 0 ₫):** Phân tách 4 kênh độc lập (*Vocal, Piano, Bass, Trống*) bằng STFT/ISTFT đa nhân, nhận diện cao độ YIN và tổng hợp ngược kèm buồng vang *Schroeder Hall Reverb* chuẩn `-14 LUFS`.
-- **Tự Gọi API Ngoài (`BYOK` — Miễn phí 0 ₫):** Tự nhập khóa cá nhân (Google Gemini, OpenAI Audio, Klangio hoặc Custom REST Endpoint) lưu mã hóa `ChaCha20-Poly1305` ngay trên máy cá nhân, gọi thẳng không qua trung gian và không tính phí.
-- **Cloud AI Máy Chủ (Tính phí theo lượt):** Dành cho người dùng không muốn tự cấu hình khóa API — chỉ tính phí theo từng lượt chuyển đổi thực tế hoặc trừ vào gói lượt đã đăng ký.
+- **Tự Gọi API Ngoài (`BYOK` — Miễn phí 0 ₫) & Cloud AI Máy Chủ (`Music ↔ Sheet`):** Linh hoạt chọn tự gắn khóa cá nhân miễn phí hoặc dùng cổng Cloud máy chủ tính phí theo lượt.
+
+![Hộp thoại 2 lựa chọn chuyển đổi MIDI ↔ Sheet: Cloud xử lý hoặc Tự dùng API tương thích / Bên thứ 3 miễn phí](assets/screenshots/midi-2modes-dialog.png)
 
 ![Chuyển đổi hai chiều MIDI ↔ Sheet, Music ↔ Sheet & Chế độ BYOK Miễn phí](assets/screenshots/bidirectional-converter.png)
 
